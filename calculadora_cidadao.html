@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="./calculadora_do_cidadao.js"defer></script>
+    <link rel="stylesheet" href="./style.css">
+    <title>cidadao</title>
+</head>
+<body>
+    <h2>Valor Futuro de Capital</h2>
+    <label for="tipo">Tipo de cálculo:</label><br>
+    <select  id="tipo">
+        <option value="Valor Futuro de Capital">Valor Futuro de Capital</option>
+        <option value="Aplicação com Depósitos Regulares">Aplicação com Depósitos Regulares</option>
+        <option value="Financiamento com Prestações Fixas">Financiamento com Prestações Fixas</option>
+    </select>
+    <hr>
+    <label for="capital">Valor:</label><br>
+    <input type="number" id="capital"><br><br>
+    <label for="taxa">Taxa de Juros:</label><br>
+    <input type="number" id="taxa"><br><br>
+    <label for="meses">Meses:</label><br>
+    <input type="number" id="meses"><br><br>
+    <button onclick="principal()">Calcular</button><br><br>
+    <div id="resposta"></div>
+</body>
+</html>
